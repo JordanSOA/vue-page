@@ -1,73 +1,97 @@
 {
-  "greetings": "Greetings dear visitor",
-  "lang_FR": "in French",
-  "lang_GB": "in English",
-  "years": "years",
-  "short_description1": "Web Developer, qualified  in \"Agile Methodologies\" with 5 years of experience in Front and Back End programming",
-  "short_description2": "Results-oriented web developer with the ability to work on the design, development and deployment of web applications from start to finish",
-  "warning_sentence1": "Please do not be alarmed by the look of this page. This application will be constantly evolving",
-  "warning_sentence2": "Any bug report is welcome",
-  "reach_txt": "reach me",
-  "what_project": "Halfway between a portfolio and a CV, the prime purpose of this project is to expose information about my background, abilities, hobbies as well as achievements.",
-  "copy_cliboard": "Email address copied to clipboard",
-  "close_txt": "Close",
-  "details_1": "Parisian Region",
-  "details_2": "Has a Job",
-  "details_3": "5 years XP",
-  "details_4": "Diploma Advanced Technician",
-  "details_5": "Agile/SCRUM",
-  "details_6": "English C2",
-  "details_x2": "Job Seeking",
-  "abt_me_title": "More details",
-  "skills_title": "Skills",
-  "socials_title": "Socials",
-  "soft_skill1": "Flexibility",
-  "soft_skill2": "Accountability",
-  "soft_skill3": "Result oriented",
-  "soft_skill4": "Patience",
-  "soft_skill5": "Communication",
-  "other_skill1": "Oriented Object Programming",
-  "other_skill2": "Model-View-Controller architecture",
-  "other_skill3": "Unit Testing",
-  "other_skill4": "Agile-SCRUM",
-  "other_skill5": "CI/CD",
-  "other_skill6": "RestAPI",
-  "others": "others",
-  "tools": "Tools",
-  "all": "All",
-  "focus_txt_1": "AI-powered software engineer who enjoys building nifty and robust solutions",
-  "focus_txt_2": "Can adapt quickly with suitable communication",
-  "focus_txt_3": "Able to deliver innovative insights into a variety of challenging situations",
-  "focus_txt_4": "Mastery of Generative AI tools and their use cases",
-  "dl_cv_text": "Download CV",
-  "playground_test_title": "Give it a try",
-  "playground_btn_play": "PLAY",
-  "playground_subtitle": "It's really just simple code snippets I wrote in my early learning days",
-  "playground_up_text": "Let's play a bit",
-  "timeline_title": "Few key moments",
-  "timeline_item_title_1": "New Start",
-  "timeline_item_title_2": "Renault Digital",
-  "timeline_item_title_3": "Graduated !",
-  "timeline_item_title_4": "Capgemini: Engie",
-  "timeline_item_title_5": "Capgemini: Renault",
-  "timeline_item_year_1": "March '19",
-  "timeline_item_year_2": "Sep '19",
-  "timeline_item_year_3": "June '21",
-  "timeline_item_year_4": "Sep '21",
-  "timeline_item_year_5": "March '24",
-  "mobileCtaLabelTimelineItem_1": "Learn more about my education by clicking on this card.",
-  "mobileCtaLabelTimelineItem_2": "Check yours truly out in this LinkedIn Video from the RD Project by clicking on this card.",
-  "mobileCtaLabelTimelineItem_3": "See the quick demo of my app by clicking on this card.",
-  "mobileCtaLabelTimelineItem_4": "See one of my latest realizations by clicking on this card.",
-  "mobileCtaLabelTimelineItem_5": "Discover the low-code platform.",
-  "ctaLabelTimelineItem_1": "Learn more about my education",
-  "ctaLabelTimelineItem_2": "Check me out in this LinkedIn Video",
-  "ctaLabelTimelineItem_3": "Watch a light demo of my app",
-  "ctaLabelTimelineItem_4": "See one of my latest realizations",
-  "ctaLabelTimelineItem_5": "Discover the low-code platform.",
-  "mainTextTimelineItem_1": "After a few weeks of self-study, I take the risk of leaving my job to launch into a 21-month conversion in alternance in order to acquire, consolidate and implement the essential knowledge of a fullstack developer.",
-  "mainTextTimelineItem_2": "Lucky to collaborate on an internal platform with high criticality in the Supply Chain of the Alliance. Design and Development of 3 projects with high VA in an international context.",
-  "mainTextTimelineItem_3": "Launch of the GotHoops project which, in addition to challenging me on the integration of third-party apps like Maps, allowed me to obtain my diploma and a certification in Agility",
-  "mainTextTimelineItem_4": "To build upon my experience at Renault, I have oriented myself towards a public site project with high traffic.",
-  "mainTextTimelineItem_5": "Back to Renault, within the architecture department, I was able to manage several referentials as a Product Leader (technical-functional) where I discovered the low-code ecosystem."
+  "profile": {
+    "role": "Full-stack developer",
+    "blurb": "AI-powered software engineer who enjoys building nifty and robust solutions.",
+    "now": "At Renault with Capgemini since March 2024. Based in the Paris region.",
+    "cv": "Download CV",
+    "contact": "Contact"
+  },
+  "header": {
+    "name": "Jordan's digital twin",
+    "disclosure": "An AI. It can make mistakes.",
+    "switchLang": "Passer en français",
+    "switchTheme": "Switch between light and dark"
+  },
+  "chat": {
+    "title": "Ask me anything about Jordan’s work",
+    "intro": "Pick a question below, or type your own. Answers come from Jordan’s CV and projects.",
+    "ask": "Ask a question",
+    "send": "Send",
+    "suggestions": "Suggested questions",
+    "thinking": "Writing an answer…",
+    "retry": "Try again",
+    "error": "The AI is not responding right now. You can still use the suggested questions, download the CV or contact Jordan directly."
+  },
+  "topics": {
+    "work": {
+      "question": "Show the experience",
+      "answer": "Jordan changed careers in 2019 and has worked mostly with Renault since, moving from developer to product leader.",
+      "source": "Source: career timeline"
+    },
+    "skills": {
+      "question": "What's the stack?",
+      "answer": "Jordan works across the stack: Java on the back end, and React, Angular or Vue on the front end.",
+      "source": "Source: skills list"
+    },
+    "project": {
+      "question": "Show me a project",
+      "answer": "GotHoops is the project that earned Jordan’s diploma in 2021.",
+      "source": "Source: career timeline"
+    },
+    "contact": {
+      "question": "How do I reach Jordan?",
+      "answer": "Jordan is currently in a job. LinkedIn or email are the best ways to get in touch.",
+      "source": "Source: profile"
+    }
+  },
+  "timeline": {
+    "start": {
+      "when": "March 2019",
+      "title": "New start",
+      "text": "Left a job for a 21-month work-study program to become a full-stack developer.",
+      "link": "About the training"
+    },
+    "renaultDigital": {
+      "when": "Sept 2019",
+      "title": "Renault Digital",
+      "text": "Designed and built 3 projects on a critical internal supply chain platform, in Java and Angular.",
+      "link": "Jordan on LinkedIn"
+    },
+    "graduated": {
+      "when": "June 2021",
+      "title": "Graduated",
+      "text": "Launched GotHoops, earned a diploma and an Agile certification.",
+      "link": "Watch the demo"
+    },
+    "engie": {
+      "when": "Sept 2021",
+      "title": "Capgemini for Engie",
+      "text": "Worked on a high-traffic public website, in Java and React.",
+      "link": "See one of the results"
+    },
+    "renault": {
+      "when": "March 2024",
+      "title": "Capgemini for Renault",
+      "text": "Product leader for several architecture referentials, on a low-code platform.",
+      "link": "Discover the platform"
+    }
+  },
+  "skills": {
+    "back": "Back end",
+    "front": "Front end",
+    "tools": "Tools",
+    "practices": "Practices"
+  },
+  "practices": {
+    "rest": "REST APIs",
+    "mvc": "MVC",
+    "testing": "Unit testing",
+    "agile": "Agile and Scrum",
+    "cicd": "CI/CD"
+  },
+  "project": {
+    "text": "The app Jordan built to graduate, with Maps integrated. It came with a certification in Agile.",
+    "demo": "Watch the demo",
+    "picture": "Basketball court with a map pin"
+  }
 }

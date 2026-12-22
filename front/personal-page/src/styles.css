@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  --purple: #542583;
+  --gold: #fdb827;
+  --bg: #fff;
+  --ink: #21102f;
+  --soft: #64566f;
+  --line: #e3dce9;
+  --edge: #8d7f99;
+  --chip: #f1ebf6;
+  --field: #fff;
+  --accent: var(--purple);
+  --strong: var(--purple);
+  --on-strong: #fff;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #1d0e2b;
+  --ink: #f6f0fa;
+  --soft: #bfb0cc;
+  --line: #3d2850;
+  --edge: #89759b;
+  --chip: #33204a;
+  --field: #281539;
+  --accent: var(--gold);
+  --strong: var(--gold);
+  --on-strong: #2a1145;
+}
+
+*, ::before, ::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 'Archivo Variable', Arial, sans-serif; }
+h1, h2, h3, h4, p, ul, ol { margin: 0; }
+h1, h2, h3 { font-weight: 800; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+form input:focus-visible { outline: 0; }
+form:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.gutter { padding-inline: clamp(16px, 4vw, 48px); }
+.primary { border: 0; background: var(--strong); color: var(--on-strong); font-weight: 700; }
+
+/* Labelled rows, shared by the timeline and skills cards. */
+.rows { width: 100%; padding: 0; list-style: none; border-top: 3px solid var(--accent); }
+.rows > li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.rows .label { font-weight: 700; color: var(--accent); }
+@media (max-width: 820px) { .rows > li { grid-template-columns: minmax(0, 1fr); } }
