@@ -1,16 +1,7 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
+import '@fontsource-variable/archivo/standard.css'
 import App from './App.vue'
-import vuetify from './plugins/vuetify';
-import FlagIcon from 'vue-flag-icon';
-import i18n from './plugins/i18n'
-import router from '../src/router/index'
+import { i18n } from './i18n'
+import './styles.css'
 
-Vue.use(FlagIcon);
-Vue.config.productionTip = false
-
-new Vue({
-  vuetify,
-  i18n,
-  router,
-  render: function (h) { return h(App) }
-}).$mount('#app')
+createApp(App).use(i18n).mount('#app')

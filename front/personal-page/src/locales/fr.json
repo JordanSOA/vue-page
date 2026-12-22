@@ -1,76 +1,97 @@
 {
-    "greetings": "Salutations chers visiteurs",
-    "lang_FR": "en Français",
-    "lang_GB": "en Anglais",
-    "years": "années",
-    "short_description1": "Ingénieur Logiciel, certifié en \"Agilité\" avec 5 ans d'expérience dans la programmation Front et Back End",
-    "short_description2": "Ingénieur Logiciel  axé sur les résultats, apte à concevoir, développer et déployer des applications web du début à la fin",
-    "warning_sentence1": "Je tiens à rappeler que cette page me sert de terrain d'exploration. Cette application sera en constante évolution",
-    "warning_sentence2": "Tout signalement de bogue est fortement apprécié",
-    "reach_txt": "contactez-moi",
-    "what_project": "À mi-chemin entre un portfolio et un CV, le principal objectif de ce projet est de présenter des éléments d'information sur mon parcours, mes capacités, mes loisirs ainsi que mes réalisations.",
-    "copy_cliboard": "Adresse électronique copiée dans le presse-papiers",
-    "close_txt": "Fermer",
-    "details_1": "Ile de France",
-    "details_2": "En Poste",
-    "details_3": "5 ans XP ",
-    "details_4": "Titre Pro Niv3",
-    "details_5": "Agile/SCRUM",
-    "details_6": "Anglais C2",
-    "details_x2": "En Recherche",
-    "abt_me_title": "Plus d’infos",
-    "skills_title": "Compétences",
-    "socials_title": "Réseaux Sociaux",
-    "soft_skill1": "Adaptabilité",
-    "soft_skill2": "Responsabilité",
-    "soft_skill3": "Orienté résultat",
-    "soft_skill4": "Patience",
-    "soft_skill5": "Communication",
-    "other_skill1": "Programmation Orientée Objet",
-    "other_skill2": "Architecture Modèle-Vue-Contrôleur",
-    "other_skill3": "Test Unitaire",
-    "other_skill4": "Agile-SCRUM",
-    "other_skill5": "CI/CD",
-    "other_skill6": "RestAPI",
-    "others": "autres",
+  "profile": {
+    "role": "Développeur full-stack",
+    "blurb": "Ingénieur logiciel prenant plaisir à concevoir des solutions astucieuses et robustes.",
+    "now": "Chez Renault avec Capgemini depuis mars 2024. Basé en Île-de-France.",
+    "cv": "Télécharger le CV",
+    "contact": "Contact"
+  },
+  "header": {
+    "name": "Jumeau numérique de Jordan",
+    "disclosure": "Une IA. Elle peut se tromper.",
+    "switchLang": "Switch to English",
+    "switchTheme": "Changer de thème clair ou sombre"
+  },
+  "chat": {
+    "title": "Posez vos questions sur le parcours de Jordan",
+    "intro": "Choisissez une question ci-dessous ou écrivez la vôtre. Les réponses viennent du CV et des projets de Jordan.",
+    "ask": "Posez une question",
+    "send": "Envoyer",
+    "suggestions": "Questions suggérées",
+    "thinking": "Réponse en cours…",
+    "retry": "Réessayer",
+    "error": "L’IA ne répond pas pour le moment. Vous pouvez utiliser les questions suggérées, télécharger le CV ou contacter Jordan directement."
+  },
+  "topics": {
+    "work": {
+      "question": "Voir le parcours",
+      "answer": "Jordan s’est reconverti en 2019 et a surtout travaillé avec Renault depuis, passant de développeur à Product Leader.",
+      "source": "Source : parcours"
+    },
+    "skills": {
+      "question": "Quelle est la stack ?",
+      "answer": "Jordan couvre toute la stack : Java côté back, et React, Angular ou Vue côté front.",
+      "source": "Source : compétences"
+    },
+    "project": {
+      "question": "Montrez-moi un projet",
+      "answer": "GotHoops est le projet qui a valu son diplôme à Jordan en 2021.",
+      "source": "Source : parcours"
+    },
+    "contact": {
+      "question": "Comment contacter Jordan ?",
+      "answer": "Jordan est actuellement en poste. LinkedIn ou l’e-mail sont les meilleurs moyens de prendre contact.",
+      "source": "Source : profil"
+    }
+  },
+  "timeline": {
+    "start": {
+      "when": "Mars 2019",
+      "title": "Nouvelle aventure",
+      "text": "Quitte un emploi pour 21 mois d’alternance afin de devenir développeur full-stack.",
+      "link": "En savoir plus sur la formation"
+    },
+    "renaultDigital": {
+      "when": "Sept. 2019",
+      "title": "Renault Digital",
+      "text": "Conçoit et développe 3 projets sur une plateforme interne critique de la supply chain, en Java et Angular.",
+      "link": "Jordan sur LinkedIn"
+    },
+    "graduated": {
+      "when": "Juin 2021",
+      "title": "Diplômé",
+      "text": "Publie GotHoops, obtient son diplôme et une certification Agile.",
+      "link": "Voir la démo"
+    },
+    "engie": {
+      "when": "Sept. 2021",
+      "title": "Capgemini pour Engie",
+      "text": "Travaille sur un site public à fort trafic, en Java et React.",
+      "link": "Voir une des réalisations"
+    },
+    "renault": {
+      "when": "Mars 2024",
+      "title": "Capgemini pour Renault",
+      "text": "Product Leader de plusieurs référentiels d’architecture, sur une plateforme low-code.",
+      "link": "Découvrir la plateforme"
+    }
+  },
+  "skills": {
+    "back": "Back-end",
+    "front": "Front-end",
     "tools": "Outils",
-    "all": "Tout",
-    "focus_txt_1": "Ingénieur logiciel prenant plaisir à concevoir des solutions astucieuses et robustes",
-    "focus_txt_2": "Sait s'adapter rapidement avec une communication adaptée",
-    "focus_txt_3": "Capable d’apporter des idées créatives à des défis complexes",
-    "focus_txt_4": "Maitrise les outils de l'IA Générative et de ses cas d'usages",
-    "dl_cv_text" : "Télécharger CV",
-    "playground_test_title": "A vous de jouer",
-    "playground_btn_play": "JOUER",
-    "playground_subtitle": "Il s'agit en fait de simples bouts de code que j'ai écrit dans mes premiers jours d'apprentissage",
-    "playground_up_text": "Jouons un peu",
-    "timeline_title": "Quelques moment-clés",
-    "timeline_item_title_1": "Nouvelle Aventure",
-    "timeline_item_title_2": "Renault Digital",
-    "timeline_item_title_3": "Diplomé !",
-    "timeline_item_title_4": "Capgemini: Engie",
-    "timeline_item_title_5": "Capgemini: Renault",
-    "timeline_item_year_1": "Mars '19",
-    "timeline_item_year_2": "Sep '19",
-    "timeline_item_year_3": "Juin '21",
-    "timeline_item_year_4": "Sep '21",
-    "timeline_item_year_5": "Mars '24",
-    "mobileCtaLabelTimelineItem_1": "En cliquant sur cette carte, vous en saurez plus sur ma formation.",
-    "mobileCtaLabelTimelineItem_2": "Retrouvez-moi dans cette Video LinkedIn du Projet RD en cliquant sur cette carte.",
-    "mobileCtaLabelTimelineItem_3": "En cliquant sur cette carte vous verrez la rapide démo de mon application.",
-    "mobileCtaLabelTimelineItem_4": "En cliquant sur cette carte vous verrez une de mes dernières realisations mise en Prod.",
-    "mobileCtaLabelTimelineItem_5": "En cliquant sur cette carte vous serez renvoyer vers le site de la plateforme low-code.",
-    "ctaLabelTimelineItem_1": "En savoir plus sur ma Formation",
-    "ctaLabelTimelineItem_2": "Voir Video LinkedIn du Projet RD",
-    "ctaLabelTimelineItem_3": "Voir Démo",
-    "ctaLabelTimelineItem_4": "Voir une de mes dernières realisations",
-    "mainTextTimelineItem_1": "Après quelques semaines d'auto-apprentissage, je prends le risque de quitter mon job pour me lancer dans une reconversion de 21 mois en alternance afin d'acquérir, consolider et mettre en oeuvre les connaissances essentiels d'un dev fullstack.",
-    "mainTextTimelineItem_2": "Chanceux de collaborer sur une plateforme interne à forte criticité de la Supply Chain de l'Alliance. Conception et Developpement de 3 projets à forte VA dans un contexte internationial.",
-    "mainTextTimelineItem_3": "Publication du projet GotHoops qui en plus de me challenger sur l'intégration d'applis tierces comme Maps, m'a perms d'obtenir mon diplôme ains qu'une certification en Agilité",
-    "mainTextTimelineItem_4": "Pour constrater avec mon expérience chez Renault, je me suis orienté vers un projet sur site public à fort traffic.",
-    "mainTextTimelineItem_5": "De retour chez Renault, au sein de la direction architecture, j'ai pu gérer plusieurs reférentiels en tant que Product Leader (technico-fonctiel) où j'ai pu découvrir l'ecosystème du low-code.",
-    "chat_with_me": "Discuter avec l'IA",
-    "ai_chatbot": "Jumeau numérique",
-    "ask_question": "Posez votre question...",
-    "tell_me_more": "Bonjour! 👋 Je suis le jumeau numérique de Jordan. N'hésitez pas à me poser toutes les questions sur mon parcours, mes compétences ou mes projets. Je suis là pour vous aider à en savoir plus sur moi!"
+    "practices": "Pratiques"
+  },
+  "practices": {
+    "rest": "API REST",
+    "mvc": "MVC",
+    "testing": "Tests unitaires",
+    "agile": "Agile et Scrum",
+    "cicd": "CI/CD"
+  },
+  "project": {
+    "text": "L’application créée par Jordan pour son diplôme, avec Maps intégré. Elle a aussi mené à une certification Agile.",
+    "demo": "Voir la démo",
+    "picture": "Terrain de basket avec un repère de carte"
+  }
 }
