@@ -4,7 +4,7 @@
 
 This personal project started after I graduated in web development, as a way to discover the VueJS framework, which I had not been able to practice during my training or my internship.
 
-Since then, it has become my lab for AI: a chatbot that answers questions about my background, and evals that combine deterministic checks with an LLM as a judge.
+Since then, it has become my lab for AI: a chatbot that answers questions about my background, and [evals](https://github.com/JordanSOA/cv-chatbot-eval) that combine deterministic checks with an LLM as a judge.
 
 Halfway between a portfolio and a CV, the prime purpose of this project is to expose information about my background, abilities, hobbies as well as achievements.
 
