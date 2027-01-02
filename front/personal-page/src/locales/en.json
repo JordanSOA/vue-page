@@ -1,6 +1,6 @@
 {
   "profile": {
-    "role": "Full-stack developer",
+    "role": "Full-stack software engineer",
     "blurb": "AI-powered software engineer who enjoys building nifty and robust solutions.",
     "now": "At Renault with Capgemini since March 2024. Based in the Paris region.",
     "cv": "Download CV",
@@ -8,7 +8,7 @@
   },
   "header": {
     "name": "Jordan's digital twin",
-    "disclosure": "An AI. It can make mistakes.",
+    "disclosure": "AIs make mistakes.",
     "switchLang": "Passer en français",
     "switchTheme": "Switch between light and dark"
   },
