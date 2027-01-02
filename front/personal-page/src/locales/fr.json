@@ -1,6 +1,6 @@
 {
   "profile": {
-    "role": "Développeur full-stack",
+    "role": "Ingénieur Logiciel fullstack",
     "blurb": "Ingénieur logiciel prenant plaisir à concevoir des solutions astucieuses et robustes.",
     "now": "Chez Renault avec Capgemini depuis mars 2024. Basé en Île-de-France.",
     "cv": "Télécharger le CV",
@@ -8,7 +8,7 @@
   },
   "header": {
     "name": "Jumeau numérique de Jordan",
-    "disclosure": "Une IA. Elle peut se tromper.",
+    "disclosure": "Une IA, ça se trompe.",
     "switchLang": "Switch to English",
     "switchTheme": "Changer de thème clair ou sombre"
   },

@@ -1,7 +1,7 @@
 // Facts that do not change with the language. Texts live in src/locales.
 export const LINKEDIN = 'https://linkedin.com/in/jordan-soares-dev-web'
 export const GITHUB = 'https://github.com/JordanSOA'
-export const EMAIL = 'jordaan.soares@gmail.com'
+export const EMAIL = 'soaresfjordan@gmail.com'
 export const PROJECT_DEMO = 'https://storage.googleapis.com/webdev_bucket/GotHoops%20-%20Light%20Demo.mp4'
 
 export const CV = {
